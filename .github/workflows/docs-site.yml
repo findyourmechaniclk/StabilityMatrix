@@ -19,6 +19,7 @@ jobs:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     name: Build and deploy docs site
+    timeout-minutes: 5
     permissions:
       contents: read
     steps:
@@ -55,6 +56,7 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     name: Build check (docs site)
+    timeout-minutes: 5
     permissions:
       contents: read
     steps:
